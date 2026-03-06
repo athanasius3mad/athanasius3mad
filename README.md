@@ -8,7 +8,7 @@
   - Business Intelligence & Data Analysis (eYouth).
   - AI Ambassadors Program Alumni (National Telecommunication Institute - NTI).
 - 🎨 When I'm not analyzing data, I enjoy exploring the creative side of tech through video editing and design.
-- 📫 How to reach me: [https://www.linkedin.com/in/athanasius-emad-97288433b?utm_source=share_via&utm_content=profile&utm_medium=member_android] or email me at [athanasiusemad6@gmail.com]
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/athanasius-emad-97288433b/) or email me at [athanasiusemad6@gmail.com](mailto:athanasiusemad6@gmail.com)
 
 ### 🛠️ Tools & Technologies:
 
